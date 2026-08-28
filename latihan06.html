@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout CSS</title>
+    <link rel="stylesheet" href="style06.css">
+</head>
+<body>
+
+    <main class="container">
+        
+        <!-- SECTION 1: CSS POSITION -->
+        <section class="card">
+            <h2>1. CSS Position</h2>
+            
+            <div class="sticky-box">
+                Sifat <code>sticky</code>: Saya akan menempel di atas saat scroll.
+            </div>
+
+            <p class="desc-text">
+                Kotak merah di bawah menggunakan <code>position: absolute</code> terhadap kotak abu-abu yang <code>position: relative</code>.
+            </p>
+
+            <div class="relative-parent">
+                Parent (Relative)
+                <div class="absolute-child">
+                    Absolute: Pojok Kanan Bawah
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: CSS DISPLAY -->
+        <section class="card">
+            <h2>2. CSS Display</h2>
+
+            <p class="desc-text">
+                Contoh <code>display: block</code> (memenuhi lebar):
+            </p>
+            <div class="block-box">
+                Block 1
+            </div>
+
+            <p class="desc-text">
+                Contoh <code>display: inline-block</code> (bersebelahan):
+            </p>
+            <div class="inline-container">
+                <div class="inline-box">Box 1</div>
+                <div class="inline-box">Box 2</div>
+            </div>
+
+            <p class="desc-text">
+                Contoh <code>display: flex</code> (modern & fleksibel):
+            </p>
+            <div class="flex-container">
+                <div class="flex-box">Flex 1</div>
+                <div class="flex-box">Flex 2</div>
+                <div class="flex-box">Flex 3</div>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>

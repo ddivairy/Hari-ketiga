@@ -1,0 +1,45 @@
+
+body{
+    align-items: center;
+}
+
+#demo{
+    align-items: center;
+    max-width: 500px;
+    margin: 40px auto;
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+h2{
+    font: helvetica 30px;
+    text-align: center;
+    color: rgb(69, 69, 173);
+}
+
+.status{
+    text-align: center;
+}
+
+.pencet-link:hover{
+    text-align: center;
+    background-color: yellow;
+    color: blue;
+    transform: translateY(-3);
+    box-shadow: 0 5px 10px black;
+}
+
+.pencet-link:active{
+    text-align: center;
+    background-color: blue;
+    color: white;
+    box-shadow: 0 5px 10px black;
+}
+
+.pencet-link:visited{
+    text-align: center;
+    background-color: rgb(71, 71, 78);
+    color: white;
+}

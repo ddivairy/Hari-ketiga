@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+    padding: 40px 20px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+/* Card Wrapper */
+.card {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.card h2 {
+    color: #1d528f;
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+    border-left: 4px solid #f1c40f;
+    padding-left: 10px;
+}
+
+code {
+    background-color: #fce4ec;
+    color: #c2185b;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 0.9rem;
+}
+
+.desc-text {
+    margin: 15px 0 10px 0;
+    font-size: 0.95rem;
+}
+
+/* --- SECTION 1: STYLES --- */
+.sticky-box {
+    position: sticky;
+    top: 10px;
+    background-color: #fff9c4;
+    padding: 12px 15px;
+    border-radius: 4px;
+    z-index: 10;
+}
+
+.relative-parent {
+    position: relative;
+    height: 180px;
+    background-color: #fafafa;
+    border: 1px dashed #ccc;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 6px;
+    color: #555;
+}
+
+.absolute-child {
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+    background-color: #ff5252;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    font-weight: bold;
+}
+
+/* --- SECTION 2: STYLES --- */
+.block-box {
+    display: block;
+    background-color: #0056b3;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    border-radius: 4px;
+    font-weight: 500;
+}
+
+.inline-container {
+    margin-bottom: 10px;
+}
+
+.inline-box {
+    display: inline-block;
+    background-color: #003366;
+    color: white;
+    padding: 12px 25px;
+    margin-right: 10px;
+    border-radius: 4px;
+    font-weight: 500;
+}
+
+.flex-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #eef2f5;
+    padding: 20px;
+    border-radius: 6px;
+}
+
+.flex-box {
+    background-color: #0056b3;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 4px;
+    font-weight: 500;
+}

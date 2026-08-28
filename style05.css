@@ -23,15 +23,13 @@ h2 {
     letter-spacing: 1px;
 }
 
-/* Tabel */
 table {
     width: 100%;
-    border-collapse: collapse; /* Menghilangkan spasi antar border cell */
+    border-collapse: collapse; 
     margin-bottom: 20px;
     font-size: 0.95rem;
 }
 
-/* Header Tabel */
 thead {
     background-color: #00468b;
     color: white;
@@ -43,26 +41,21 @@ th {
     font-weight: 600;
 }
 
-/* Body Tabel */
 td {
     padding: 12px 15px;
     border-bottom: 1px solid #ddd;
 }
 
-/* Warna Selang-Seling */
-/* baris genap */
 tbody tr:nth-child(even) {
     background-color: #f2f7ff;
 }
 
-/* Hover Effect */
 tbody tr:hover {
     background-color: #f5eedf;
     cursor: pointer;
     transition: 0.2s;
 }
 
-/* Status */
 .status {
     padding: 5px 10px;
     border-radius: 20px;
@@ -73,7 +66,6 @@ tbody tr:hover {
 .lulus { background-color: #8bb6a0; color: #065f46; }
 .proses { background-color: #fef3c7; color: #92400e; }
 
-/* Responsive Mobile (Handphone) */
 @media (max-width: 576px) {
     table { font-size: 0.8rem; }
     th, td { padding: 10px 5px; }

@@ -1,45 +1,65 @@
-
-body{
-    align-items: center;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-#demo{
+body {
+    font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    display: flex;
+    min-height: 100vh;
+    justify-content: center;
     align-items: center;
-    max-width: 500px;
-    margin: 40px auto;
-    background-color: rgba(255, 255, 255, 0.9);
+    color: #333;
+}
+
+.container {
+    background: white;
     padding: 40px;
-    border-radius: 10px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    text-align: center;
+    max-width: 500px;
 }
 
-h2{
-    font: helvetica 30px;
-    text-align: center;
-    color: rgb(69, 69, 173);
+h2 {
+    margin-bottom: 20px;
+    color: #00468b;
 }
 
-.status{
-    text-align: center;
+p {
+    margin-bottom: 30px;
+    line-height: 1.6;
 }
 
-.pencet-link:hover{
-    text-align: center;
-    background-color: yellow;
-    color: blue;
-    transform: translateY(-3);
-    box-shadow: 0 5px 10px black;
-}
-
-.pencet-link:active{
-    text-align: center;
-    background-color: blue;
+.btn-link:link {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #00468b;
     color: white;
-    box-shadow: 0 5px 10px black;
+    padding: 15px 30px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    border: 2px solid #00468b;
 }
 
-.pencet-link:visited{
-    text-align: center;
-    background-color: rgb(71, 71, 78);
+.btn-link:visited {
+    background-color: #6c757d;
+    border-color: #6c757d;
     color: white;
+}
+
+.btn-link:hover {
+    background-color: #ffcc00;
+    color: #00468b;
+    border-color: #00468b;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+}
+
+.btn-link:active {
+    background-color: #e6b800;
+    transform: translateY(1px);
 }

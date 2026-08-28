@@ -1,7 +1,6 @@
 * {
     margin: 0;
     padding: 0;
-    /* untuk mempermudah pengaturan padding & border tanpa merubah ukuran total elemen */
     box-sizing: border-box;
 }
 
@@ -56,14 +55,12 @@ h2 {
 
 /* Section 1: Hero */
 #hero {
-    background-image: url('https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=80&w=1600');
+    background-image: url('https://images.unsplash.com/photo-1577667991498-7a08c3202fc1?mark=https:%2F%2Fimages.unsplash.com%2Fopengraph%2Flogo.png&mark-w=64&mark-align=top%2Cleft&mark-pad=50&h=630&w=1200&crop=faces%2Cedges&blend-w=1&blend=000000&blend-mode=normal&blend-alpha=10&auto=format&fit=crop&q=60&ixid=M3wxMjA3fDB8MXxhbGx8fHx8fHx8fHwxNzM1NjkzNjkzfA&ixlib=rb-4.0.3');
     background-size: cover;
     background-position: center;
 }
 
 #hero .container {
-    /* opacity membuat seluruh elemen (teks & bg) transparan */
-    /* Nilai 0.0 - 1.0 */
     opacity: 0.85;
     background-color: #000;
     color: #fff;
@@ -93,19 +90,19 @@ code {
     background-image: url('https://www.transparenttextures.com/patterns/60-lines.png');
     background-repeat: repeat;
     background-color: #3498db;
-    background-size: auto; /* Gambar pola tetap ukuran aslinya */
+    background-size: auto; 
 }
 
 .size-contain-demo {
-    width: 400px;
+    width: 500px;
     height: 200px;
-    margin: 20px auto; /* Memberi margin dan center*/
+    margin: 20px auto; 
     border: 3px solid #fff;
-    background-image: url('https://images.unsplash.com/photo-1542831371-29b0f74f9713?q=80&w=600');
+    background-image: url('https://www.carolinemaryan.com/wp-content/uploads/2022/06/Strawberry_Moon-1-1024x631.jpg');
     background-size: contain;
     background-repeat: no-repeat;
     background-position: center;
-    background-color: #2c3e50; /* warna pengisi ruang kosong */
+    background-color: #2c3e50;
 }
 
 /* Section 3: Repeat & Size */
@@ -116,19 +113,8 @@ code {
     background-size: 500px;
 }
 
-.size-contain-demo {
-    width: 400px;
-    height: 200px;
-    margin: 20px auto; /* Memberi margin dan center*/
-    border: 3px solid #fff;
-    background-image: url('https://images.unsplash.com/photo-1542831371-29b0f74f9713?q=80&w=600');
-    background-size: contain;
-    background-repeat: no-repeat;
-    background-position: center;
-    background-color: #2c3e50; /* warna pengisi ruang kosong */
-}
 
-/* Section 3: Repeat & Size */
+/* Section 4: Background Attachment */
 #attachment {
     background-image: url('https://tse3.mm.bing.net/th/id/OIP.pWfM-I_a0La2Puo3vu2L_AHaE-?r=0&rs=1&pid=ImgDetMain&o=7&rm=3');
     background-repeat: no-repeat;
@@ -138,8 +124,6 @@ code {
 }
 
 #attachment .container {
-    /* opacity membuat seluruh elemen (teks & bg) transparan */
-    /* Nilai 0.0 - 1.0 */
     opacity: 0.85;
     background-color: #000;
     color: #fff;

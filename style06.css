@@ -19,7 +19,6 @@ body {
     gap: 30px;
 }
 
-/* Card Wrapper */
 .card {
     background-color: #ffffff;
     padding: 30px;
@@ -48,7 +47,6 @@ code {
     font-size: 0.95rem;
 }
 
-/* --- SECTION 1: STYLES --- */
 .sticky-box {
     position: sticky;
     top: 10px;
@@ -81,7 +79,6 @@ code {
     font-weight: bold;
 }
 
-/* --- SECTION 2: STYLES --- */
 .block-box {
     display: block;
     background-color: #0056b3;

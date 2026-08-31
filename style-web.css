@@ -38,7 +38,7 @@ li a{
     color: white;
     text-decoration: none;
     font-size: 1rem;
-    transition: color 3s;
+    transition: color 0.3s;
 }
 
 a{
@@ -118,10 +118,10 @@ li a:hover{
 }
 
 .card-box{
-    background-color: #4a509e; /* Warna dasar oranye */
+    background-color: #4a509e; 
     color: #fdfdfd;
     padding: 15px 12px;
-    border-radius: 12px; /* Lengkungan di setiap sudut kotak */
+    border-radius: 12px;
     flex: 1;
     min-width: 180px;
     max-width: 220px;
